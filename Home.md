@@ -1,3 +1,3 @@
 # Welcome to the Altbot wiki!
 
-See [FAQ](../FAQ)
+## See [FAQ](../FAQ)
