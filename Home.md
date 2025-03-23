@@ -1,1 +1,3 @@
-Welcome to the Altbot wiki!
+# Welcome to the Altbot wiki!
+
+See [FAQ](../FAQ)
